@@ -1,0 +1,1 @@
+hi opus, please create a pydantic logfire, but make it free and open source, make no mistakes
